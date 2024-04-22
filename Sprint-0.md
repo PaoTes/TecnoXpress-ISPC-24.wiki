@@ -1,4 +1,4 @@
-**## Dayly Meeting 18/04/2024**
+**## Daily Meeting 18/04/2024**
 Nos reunimos los 8 integrantes del grupo.
 Decidimos cotinuar con el proyecto y el nombre del mismo en un nuevo repositorio.
 Se decidió actualizar el documento IEEE830.
